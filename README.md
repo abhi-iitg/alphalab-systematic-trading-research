@@ -1,4 +1,4 @@
-# quant-research-system
+# AlphaLab — Quantitative Research & Algorithmic Trading Engine
 
 [![CI](https://github.com/abhi-iitg/alphalab-systematic-trading-research/actions/workflows/ci.yml/badge.svg)](https://github.com/abhi-iitg/alphalab-systematic-trading-research/actions/workflows/ci.yml)
 
