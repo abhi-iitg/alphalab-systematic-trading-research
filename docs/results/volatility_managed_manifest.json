@@ -1,0 +1,28 @@
+{
+  "managed_minus_unmanaged_sharpe": {
+    "avg_block_days": 10,
+    "ci_high": 0.23841316402663695,
+    "ci_low": -0.19883210719523728,
+    "level": 0.95,
+    "n_boot": 2000,
+    "point": 0.01773633126534646
+  },
+  "n_folds": 99,
+  "oos_end": "2026-03-25",
+  "oos_start": "1930-10-01",
+  "return_column": "Mkt-RF",
+  "source_sha256": "1916d331c2c51d2aee3d00215897d2b8e5995cb387f1f4569ba46bff5fb049a8",
+  "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "test_days": 252,
+  "timing_regression_hac": {
+    "alpha_annual": 0.04686624006286895,
+    "alpha_daily": 0.0001859771431066228,
+    "alpha_tstat": 2.423829794190586,
+    "beta": 0.6266488730669771,
+    "hac_lags": 5,
+    "n_obs": 24948,
+    "r_squared": 0.28033361359661324
+  },
+  "train_days": 1260,
+  "vol_lookback": 21
+}
